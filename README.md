@@ -45,3 +45,26 @@ SmartToDo is a simple and efficient task management API built with FastAPI. It a
 ### R8: Prioritet bo‘yicha vazifalar
 ### R9: Kategoriya bo‘yicha vazifalar
 ### R10: Yaqinda qo‘shilgan vazifalar
+
+
+
+
+
+
+## 1. Business Plan
+
+### 1.1. Proyektingiz nima muammoni yechadi?
+
+Ko‘pchilik odamlar kundalik vazifalarini tartibli boshqara olmaydi. Muhim ishlar unutiladi va vaqt noto‘g‘ri rejalashtiriladi, natijada samaradorlik kamayadi.
+
+### 1.2. Siz qanday yechim taklif qilasiz?
+
+SmartToDo — vazifalarni bir joyda boshqarish imkonini beruvchi web-ilova. Foydalanuvchi vazifalarni yaratadi, muddat belgilaydi va bajarilganini nazorat qiladi.
+
+### 1.3. Yechimingiz qanday imkoniyatlarga ega?
+
+- Ro‘yxatdan o‘tish va tizimga kirish  
+- Vazifalarni qo‘shish, tahrirlash va o‘chirish  
+- Prioritet va kategoriya belgilash  
+- Eslatmalar va bildirishnomalar  
+- Statistik hisobotlar
